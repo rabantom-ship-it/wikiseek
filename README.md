@@ -1,4 +1,4 @@
-# WikiSeek — sitio público
+# WikiSeek - sitio privado 
 
 Sitio estático de la biblioteca WikiSeek y de los tres libros de Roger Abanto Marín.
 
